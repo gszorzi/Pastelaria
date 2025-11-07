@@ -57,7 +57,7 @@
         <div class="container">
             <div class="row fullscreen align-items-center justify-content-between">
                 <div class="col-lg-12 banner-content">
-                    <h1 class="text-white text-center">“Crocante por fora, Irresitível por dentro!”</h1>
+                    <h1 class="text-white text-center">“Crocante por fora, Irresistível por dentro!”</h1>
 
                     <div class="d-flex justify-content-center">
                         <a href="#sobre" class="primary-btn text-uppercase">Conheça melhor</a>
